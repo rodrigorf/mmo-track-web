@@ -22,21 +22,30 @@ function App() {
                 Gaming Journey
               </span>
             </h1>
-            
+
             <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
               Track your progress across all your favorite MMO games, earn rewards, and unlock achievements. 
               Turn your gaming passion into an epic adventure with gamified progression.
             </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <button className="group relative px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-full text-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25">
-                <span className="relative z-10">Start Your Quest</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-purple-700 to-pink-700 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              </button>
-              
-              <button className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-full text-lg transition-all duration-300 hover:bg-white/10 hover:border-white/50">
-                Watch Demo
-              </button>
+
+            <div className="flex justify-center items-center">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.example.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-8 py-4 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-full text-lg transition-all duration-300 shadow-lg"
+                style={{ minWidth: 220 }}
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 512 512" fill="none">
+                  <g>
+                    <path d="M325.3 234.3L104.7 25.7C97.2 18.7 87.2 15.7 77.7 18.7C68.2 21.7 61 30.2 61 40.2V471.8C61 481.8 68.2 490.3 77.7 493.3C80.1 494.1 82.6 494.5 85 494.5C91.7 494.5 98.2 492.1 104.7 486.3L325.3 277.7L325.3 234.3Z" fill="#fff"/>
+                    <path d="M349.7 256L390.2 215.5L120.2 25.7C116.2 23.1 111.7 21.7 107.2 21.7C104.7 21.7 102.2 22.1 99.7 22.9L349.7 256Z" fill="#A4C639"/>
+                    <path d="M349.7 256L99.7 489.1C102.2 489.9 104.7 490.3 107.2 490.3C111.7 490.3 116.2 488.9 120.2 486.3L390.2 296.5L349.7 256Z" fill="#A4C639"/>
+                    <path d="M451.7 239.7L400.2 208.1L359.7 248.6L400.2 289.1L451.7 257.5C460.2 252.3 460.2 244.1 451.7 239.7Z" fill="#fff"/>
+                  </g>
+                </svg>
+                <span>Get it on Google Play</span>
+              </a>
             </div>
           </div>
         </div>
@@ -86,16 +95,7 @@ function App() {
         </div>
       </div>
 
-      {/* Stats Section */}
-      <div className="py-20 bg-gradient-to-r from-purple-800/30 to-pink-800/30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-8 text-center">
-            <StatCard number="50+" label="Supported Games" icon={<Gamepad2 className="w-8 h-8" />} />
-            <StatCard number="10K+" label="Active Players" icon={<Users className="w-8 h-8" />} />
-            <StatCard number="1M+" label="Levels Tracked" icon={<Star className="w-8 h-8" />} />
-          </div>
-        </div>
-      </div>
+  {/* Stats Section removed: App not published yet */}
 
       {/* CTA Section */}
       <div className="py-24">
