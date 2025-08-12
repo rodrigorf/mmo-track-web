@@ -17,15 +17,14 @@ function App() {
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-              Level Up Your
+              Download MMO Track
               <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent block">
-                Gaming Journey
+                Mobile App
               </span>
             </h1>
 
             <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
-              Track your progress across all your favorite MMO games, earn rewards, and unlock achievements. 
-              Turn your gaming passion into an epic adventure with gamified progression.
+              The ultimate mobile app for MMO gamers! Track your progress across all your favorite games, earn rewards, and unlock achievements. Download now on Android!
             </p>
 
             <div className="flex justify-center items-center">
@@ -51,15 +50,32 @@ function App() {
         </div>
       </div>
 
+      {/* Screenshots Section */}
+      <div className="py-24 bg-gradient-to-br from-gray-900/80 to-indigo-900/60">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-white mb-4">See MMO Track in Action</h2>
+            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+              Explore some of the main screens and features of the MMO Track app before you download.
+            </p>
+          </div>
+          <div className="flex flex-col md:flex-row gap-8 justify-center items-center">
+            <img src="/2.jpeg" alt="App screenshot 1" className="rounded-2xl shadow-2xl w-full md:w-1/3 object-cover border-4 border-indigo-700/30" />
+            <img src="/5.jpeg" alt="App screenshot 2" className="rounded-2xl shadow-2xl w-full md:w-1/3 object-cover border-4 border-indigo-700/30" />
+            <img src="/6.jpeg" alt="App screenshot 3" className="rounded-2xl shadow-2xl w-full md:w-1/3 object-cover border-4 border-indigo-700/30" />
+          </div>
+        </div>
+      </div>
+
       {/* Features Section */}
       <div className="py-24 bg-gray-900/50 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-4">
-              Why Gamers Choose LevelTracker
+              Why Gamers Choose MMO Track
             </h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-              Experience the ultimate gaming companion that transforms how you track and celebrate your progress
+              Experience the ultimate mobile gaming companion that transforms how you track and celebrate your progress
             </p>
           </div>
           
@@ -103,15 +119,28 @@ function App() {
           <div className="bg-gradient-to-r from-purple-900/50 to-pink-900/50 backdrop-blur-sm rounded-3xl p-12 border border-purple-500/20">
             <Coins className="w-16 h-16 text-yellow-400 mx-auto mb-6" />
             <h2 className="text-4xl font-bold text-white mb-6">
-              Ready to Transform Your Gaming?
+              Ready to Level Up Your Gaming?
             </h2>
             <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-              Join thousands of gamers who are already leveling up their experience. 
-              Start tracking, earning, and achieving more today.
+              Join the ultimate MMO tracking experience on your mobile device. 
+              Download MMO Track now and start your epic gaming journey!
             </p>
-            <button className="px-10 py-5 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold rounded-full text-xl transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25">
-              Begin Your Adventure
-            </button>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.example.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 px-10 py-5 bg-green-600 hover:bg-green-700 text-white font-bold rounded-full text-xl transition-all duration-300 shadow-lg"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 512 512" fill="none">
+                <g>
+                  <path d="M325.3 234.3L104.7 25.7C97.2 18.7 87.2 15.7 77.7 18.7C68.2 21.7 61 30.2 61 40.2V471.8C61 481.8 68.2 490.3 77.7 493.3C80.1 494.1 82.6 494.5 85 494.5C91.7 494.5 98.2 492.1 104.7 486.3L325.3 277.7L325.3 234.3Z" fill="#fff"/>
+                  <path d="M349.7 256L390.2 215.5L120.2 25.7C116.2 23.1 111.7 21.7 107.2 21.7C104.7 21.7 102.2 22.1 99.7 22.9L349.7 256Z" fill="#A4C639"/>
+                  <path d="M349.7 256L99.7 489.1C102.2 489.9 104.7 490.3 107.2 490.3C111.7 490.3 116.2 488.9 120.2 486.3L390.2 296.5L349.7 256Z" fill="#A4C639"/>
+                  <path d="M451.7 239.7L400.2 208.1L359.7 248.6L400.2 289.1L451.7 257.5C460.2 252.3 460.2 244.1 451.7 239.7Z" fill="#fff"/>
+                </g>
+              </svg>
+              <span>Download on Google Play</span>
+            </a>
           </div>
         </div>
       </div>
@@ -122,10 +151,10 @@ function App() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
               <Gamepad2 className="w-8 h-8 text-purple-400" />
-              <span className="text-2xl font-bold text-white">LevelTracker</span>
+              <span className="text-2xl font-bold text-white">MMO Track</span>
             </div>
             <p className="text-gray-400">
-              © 2025 LevelTracker. Level up your gaming experience.
+              © 2025 MMO Track. Level up your mobile gaming experience.
             </p>
           </div>
         </div>
