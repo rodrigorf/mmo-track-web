@@ -183,7 +183,7 @@ function Privacy() {
             </p>
             <div className="bg-gray-800/50 rounded-lg p-4">
               <p className="text-white font-semibold">MMO Track Support</p>
-              <p className="text-gray-300">Email: rodrigorf33@gmail.com</p>
+              <p className="text-gray-300">Email: allkingsblogs@gmail.com</p>
             </div>
           </section>
 
