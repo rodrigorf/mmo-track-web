@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { Gamepad2, Trophy, Coins, Users, Star, Zap, Target, Gift } from 'lucide-react';
 
 function App() {
@@ -153,9 +154,14 @@ function App() {
               <Gamepad2 className="w-8 h-8 text-purple-400" />
               <span className="text-2xl font-bold text-white">MMO Track</span>
             </div>
-            <p className="text-gray-400">
-              © 2025 MMO Track. Level up your mobile gaming experience.
-            </p>
+            <div className="flex flex-col md:flex-row items-center gap-4">
+              <Link to="/privacy" className="text-gray-400 hover:text-white transition-colors">
+                Privacy Policy
+              </Link>
+              <p className="text-gray-400">
+                © 2025 MMO Track. Level up your mobile gaming experience.
+              </p>
+            </div>
           </div>
         </div>
       </footer>
