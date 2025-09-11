@@ -30,7 +30,7 @@ function App() {
 
             <div className="flex justify-center items-center">
               <a
-                href="https://play.google.com/store/apps/details?id=com.example.app"
+                href="https://play.google.com/store/apps/details?id=com.rodrigoreisf.mmotrack"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 px-8 py-4 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-full text-lg transition-all duration-300 shadow-lg"
@@ -127,7 +127,7 @@ function App() {
               Download MMO Track now and start your epic gaming journey!
             </p>
             <a
-              href="https://play.google.com/store/apps/details?id=com.example.app"
+              href="https://play.google.com/store/apps/details?id=com.rodrigoreisf.mmotrack"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 px-10 py-5 bg-green-600 hover:bg-green-700 text-white font-bold rounded-full text-xl transition-all duration-300 shadow-lg"
